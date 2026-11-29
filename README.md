@@ -1,6 +1,6 @@
 | Image | Title | Link |
 |:---:|---|:---:|
-|  <img width="674" height="296" alt="image" src="https://github.com/user-attachments/assets/fb969c1b-8631-4306-8536-5ec633cd93d0" />
+| <img width="674" height="296" alt="image" src="https://github.com/user-attachments/assets/fb969c1b-8631-4306-8536-5ec633cd93d0" />
  | |Deloitte Complete Study Materials | | https://docs.google.com/document/d/13OYvp4Nc4iEA_qzNL5vyW4quQ1Gjvofn/mobilebasic?|
 
 | <img width="300" height="150" alt="Cognizant Hiring" src="https://github.com/user-attachments/assets/aef7b7ea-50f2-4003-b3ee-ade361fe40a1" /> | Cognizant Biggest Mass Hiring Link | [Click Here](https://app.joinsuperset.com/join/#/signup/student/jobprofiles/0e4dbdd7-9bef-48b1-a0cd-c574238f40d4) |
