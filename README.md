@@ -1,5 +1,7 @@
 | Image | Title | Link |
 |:---:|---|:---:|
+|<img width="738" height="222" alt="image" src="https://github.com/user-attachments/assets/c78b40cf-daf6-4826-a11f-5d9fef2778b9" /> | virtual free Internship Certificate | | https://www.thiranex.in/ | 
+
 | <img width="300" height="150" alt="Deloitte Study Materials" src="https://github.com/user-attachments/assets/fb969c1b-8631-4306-8536-5ec633cd93d0" /> | Deloitte Complete Study Materials | [Click Here](https://docs.google.com/document/d/13OYvp4Nc4iEA_qzNL5vyW4quQ1Gjvofn/mobilebasic) |
 | <img width="300" height="150" alt="TCS NQT" src="https://github.com/user-attachments/assets/134c411c-6433-437f-b717-494bbd440a77" /> | TCS NQT Preparation Resources | [Click Here](https://takeuforward.org/blogs/interview-preparation/tcs-nqt-sheet) |
 | <img width="300" height="150" alt="Cognizant Hiring" src="https://github.com/user-attachments/assets/aef7b7ea-50f2-4003-b3ee-ade361fe40a1" /> | Cognizant Biggest Mass Hiring Link | [Click Here](https://app.joinsuperset.com/join/#/signup/student/jobprofiles/0e4dbdd7-9bef-48b1-a0cd-c574238f40d4) |
