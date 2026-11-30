@@ -1,6 +1,9 @@
 
 | Image | Title | Link |
 |:---:|---|:---:|
+|<img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/55de050c-2ac8-497f-8c00-5174e95f5fff" />
+ | TCS NQT Preparation Plan |[click Here](https://docs.google.com/document/d/1HWJPlE1Q0iceL5aC-Jd3HRMI33HV1oAdDgO8eqhiHlg/mobilebasic?utm_source=sp_auto_dm) | 
+
 | <img width="300" height="150" alt="Virtual Free Internship Certificate" src="https://github.com/user-attachments/assets/c78b40cf-daf6-4826-a11f-5d9fef2778b9" /> | **Virtual Free Internship Certificate** | [Click Here](https://www.thiranex.in/) |
 | <img width="300" height="150" alt="Deloitte Study Materials" src="https://github.com/user-attachments/assets/fb969c1b-8631-4306-8536-5ec633cd93d0" /> | **Deloitte Complete Study Materials** | [Click Here](https://docs.google.com/document/d/13OYvp4Nc4iEA_qzNL5vyW4quQ1Gjvofn/mobilebasic) |
 | <img width="300" height="150" alt="TCS NQT" src="https://github.com/user-attachments/assets/134c411c-6433-437f-b717-494bbd440a77" /> | **TCS NQT Preparation Resources** | [Click Here](https://takeuforward.org/blogs/interview-preparation/tcs-nqt-sheet) |
