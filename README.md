@@ -1,7 +1,8 @@
 
 | Image | Title | Link |
 |:---:|---|:---:|
-| <img width="300" height="150" alt="Infosys Study Materials" src="https://github.com/user-attachments/assets/87e0efee-dd80-4dbc-8a42-ec3663e390d6" /> | **Infosys Study Materials** | [Click Here](https://docs.google.com/document/d/1Hfv_EEbo6nX6lh67QQqrOwukBLbqFpGSiX4js0VMsEA/edit?usp=sharing) |
+| <img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/56dffb73-4e6e-450f-ac73-31cb8cce7339" />
+ | **Infosys Study Materials** | [Click Here](https://docs.google.com/document/d/1Hfv_EEbo6nX6lh67QQqrOwukBLbqFpGSiX4js0VMsEA/edit?usp=sharing) |
 |<img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/55de050c-2ac8-497f-8c00-5174e95f5fff" />| **TCS NQT Preparation Plan** |[click Here](https://docs.google.com/document/d/1HWJPlE1Q0iceL5aC-Jd3HRMI33HV1oAdDgO8eqhiHlg/mobilebasic?utm_source=sp_auto_dm) | 
 | <img width="300" height="150" alt="Virtual Free Internship Certificate" src="https://github.com/user-attachments/assets/c78b40cf-daf6-4826-a11f-5d9fef2778b9" /> | **Virtual Free Internship Certificate** | [Click Here](https://www.thiranex.in/) |
 | <img width="300" height="150" alt="Deloitte Study Materials" src="https://github.com/user-attachments/assets/fb969c1b-8631-4306-8536-5ec633cd93d0" /> | **Deloitte Complete Study Materials** | [Click Here](https://docs.google.com/document/d/13OYvp4Nc4iEA_qzNL5vyW4quQ1Gjvofn/mobilebasic) |
