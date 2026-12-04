@@ -1,7 +1,7 @@
 
 | Image | Title | Link |
 |:---:|---|:---:|
-|<img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/e1cb4ca6-4b59-4712-a108-7ec65dda1feb" />| Reventure  |[Apply here] (https://www.revature.com/revature-junior-trainer-candidature-confirmation-form?fbclid=PAT01DUAV_QlpleHRuA2FlbQIxMABwZG9mAnNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABp3c9eAKMe0zjw4JcCh4LGO0LoeItbDhuALWngZIedbwI4XnfRqL_fSB0he6P_aem_uTEOmYxvv8Eyk20EJNcCIg|
+|<img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/e1cb4ca6-4b59-4712-a108-7ec65dda1feb" />| Reventure  |[Apply here] (https://www.revature.com/revature-junior-trainer-candidature-confirmation-form?fbclid=PAT01DUAV_QlpleHRuA2FlbQIxMABwZG9mAnNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABp3c9eAKMe0zjw4JcCh4LGO0LoeItbDhuALWngZIedbwI4XnfRqL_fSB0he6P_aem_uTEOmYxvv8Eyk20EJNcCIg)|
 | <img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/bca44456-7ce1-4e0e-b38b-df96132f7d42" />| 6 Biggest Mass Hirning | [Click Here](https://docs.google.com/document/d/1yNXYQlRCYckxGJp-IJUb5fF3MWKaNbqN9CxkYBg3ybQ/edit?tab=t.0)|
 | <img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/56dffb73-4e6e-450f-ac73-31cb8cce7339" />| **Infosys Study Materials** | [Click Here](https://docs.google.com/document/d/1Hfv_EEbo6nX6lh67QQqrOwukBLbqFpGSiX4js0VMsEA/edit?usp=sharing) |
 |<img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/55de050c-2ac8-497f-8c00-5174e95f5fff" />| **TCS NQT Preparation Plan** |[click Here](https://docs.google.com/document/d/1HWJPlE1Q0iceL5aC-Jd3HRMI33HV1oAdDgO8eqhiHlg/mobilebasic?utm_source=sp_auto_dm) | 
