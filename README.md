@@ -1,6 +1,7 @@
 
 | Image | Title | Link |
 |:---:|---|:---:|
+|<img width="164" height="148" alt="image" src="https://github.com/user-attachments/assets/7ff53e11-ad6b-4036-8a3a-e6bff66d6656" /> |PWC |[Apply Here](https://app.joinsuperset.com/join/#/signup/student/jobprofiles/b135b47a-696e-46b9-89aa-d1f5377a23b5)
 |<img width="369" height="136" alt="image" src="https://github.com/user-attachments/assets/b14b4cd1-72b9-4e31-8517-546d52f8e26b" />| Genpact |[Apply here](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Analyst--Intelligent-Data-Management-5B_JR10037569?utm_source=sp_auto_dm&utm_referrer=sp_auto_dm&fbclid=PAT01DUAWCDBdleHRuA2FlbQIxMABwZG9mAnNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABp9Wjs33PcUlf8wuPJo-3VXvdQZnTYhEg4pQF96by6x_4BnkS0p1kQwB9FkKM_aem_SMHbuwZOtUcx8zCXWJS0lA)]|
 | <img width="300" height="150" alt="Deloitte Resume Tips" src="https://github.com/user-attachments/assets/3d3a9042-4da8-4890-aa23-e4c2a9a122f4" /> | **Deloitte Resume & Preparation Tips** | [Click Here](https://docs.google.com/document/d/17YIYI5FaWB7hTqxHMpJcnrCQHeNC-hAWi2jGP7k-df0/edit?usp=sharing) |
 | <img width="300" height="150" alt="Deloitte Study Materials" src="https://github.com/user-attachments/assets/fb969c1b-8631-4306-8536-5ec633cd93d0" /> | **Deloitte Complete Study Materials** | [Click Here](https://docs.google.com/document/d/13OYvp4Nc4iEA_qzNL5vyW4quQ1Gjvofn/mobilebasic) |
