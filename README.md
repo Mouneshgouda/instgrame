@@ -1,42 +1,20 @@
 
 # 🚀 Placement Preparation & Job Opportunities
 
-## 📚 Study Materials & Interview Preparation
-
-| Resource | Description | Link |
-|---|---|---|
-| Deloitte Resume Tips | Resume & Preparation Tips | [Click Here](https://docs.google.com/document/d/17YIYI5FaWB7hTqxHMpJcnrCQHeNC-hAWi2jGP7k-df0/edit?usp=sharing) |
-| Deloitte Study Materials | Complete Study Materials | [Click Here](https://docs.google.com/document/d/13OYvp4Nc4iEA_qzNL5vyW4quQ1Gjvofn/mobilebasic) |
-| TCS NQT | Preparation Resources 2027 | [Click Here](https://takeuforward.org/blogs/interview-preparation/tcs-nqt-sheet) |
-| HR Interview | HR Interview Questions & Preparation | [Click Here](https://github.com/Mouneshgouda/instgrame/blob/main/1752442700815.pdf) |
-| Mass Hiring | 6 Biggest Mass Hiring Companies | [Click Here](https://docs.google.com/document/d/1yNXYQlRCYckxGJp-IJUb5fF3MWKaNbqN9CxkYBg3ybQ/edit?tab=t.0) |
-| Infosys | Infosys Study Materials | [Click Here](https://docs.google.com/document/d/1Hfv_EEbo6nX6lh67QQqrOwukBLbqFpGSiX4js0VMsEA/edit?usp=sharing) |
-| TCS NQT | Preparation Plan | [Click Here](https://docs.google.com/document/d/1HWJPlE1Q0iceL5aC-Jd3HRMI33HV1oAdDgO8eqhiHlg/mobilebasic?utm_source=sp_auto_dm) |
-| Machine Learning | Product-Based Projects with Source Code | [Click Here](https://drive.google.com/file/d/1Ee-NO0a1MSFPqsySnHoCczECzPXbsiel/view) |
-
-## 💼 Job Opportunities & Applications
-
-| Company | Position / Details | Apply Link |
-|---|---|---|
-| PwC | Recruitment Opportunity | [Apply Here](https://app.joinsuperset.com/join/#/signup/student/jobprofiles/b135b47a-696e-46b9-89aa-d1f5377a23b5) |
-| Genpact | Analyst – Intelligent Data Management | [Apply Here](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Analyst--Intelligent-Data-Management-5B_JR10037569?utm_source=sp_auto_dm&utm_referrer=sp_auto_dm&fbclid=PAT01DUAWCDBdleHRuA2FlbQIxMABwZG9mAnNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABp9Wjs33PcUlf8wuPJo-3VXvdQZnTYhEg4pQF96by6x_4BnkS0p1kQwB9FkKM_aem_SMHbuwZOtUcx8zCXWJS0lA) |
-| Revature | Junior Trainer Opportunity | [Apply Here](https://www.revature.com/revature-junior-trainer-candidature-confirmation-form?fbclid=PAT01DUAV_QlpleHRuA2FlbQIxMABwZG9mAnNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABp3c9eAKMe0zjw4JcCh4LGO0LoeItbDhuALWngZIedbwI4XnfRqL_fSB0he6P_aem_uTEOmYxvv8Eyk20EJNcCIg) |
-| HCLTech | Recruitment Opportunity | [Apply Here](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=N-edGDrJWk-LaG9MqZQZEs7ZQa-jV8dKqgLxmHVlbZZUMTBJN0pXVzZPNzFGUjBPRFlGMUNSM1JZSi4u&fbclid=PAT01DUAV1EhxleHRuA2FlbQIxMABwZG9mAnNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABpzUiJ0UWKqVuJiI-IAQHB2MklnDSFYgAwiDxOQjW-V4BgOKEaNF0ZrvxH5br_aem_hFJ3KrWfDl3euTeC3fF-Bw) |
-| Cognizant | Mass Hiring Opportunity | [Apply Here](https://app.joinsuperset.com/join/#/signup/student/jobprofiles/0e4dbdd7-9bef-48b1-a0cd-c574238f40d4) |
-| Infosys | System Engineer – 2027 Batch | [Apply Here](https://surveys.infosysapps.com/r/a/SEcampusregistration2027batch) |
-
-## 🎓 Internship Opportunities
-
-| Platform | Details | Link |
-|---|---|---|
-| Thiranex | Virtual Free Internship Certificate | [Visit Here](https://www.thiranex.in/) |
-
----
-
-### ⭐ Important Note
-- Check eligibility criteria before applying.
-- Verify application deadlines on official websites.
-- Keep your resume updated.
-- Prepare well for aptitude, coding and HR interviews.
-
-**All the best for your placements! 🎯**
+| Image | Title | Link |
+|:---:|:---:|:---:|
+| <img src="https://github.com/user-attachments/assets/3d3a9042-4da8-4890-aa23-e4c2a9a122f4" width="200" alt="Deloitte Resume Tips"> | **Deloitte Resume & Preparation Tips** | [Click Here](https://docs.google.com/document/d/17YIYI5FaWB7hTqxHMpJcnrCQHeNC-hAWi2jGP7k-df0/edit?usp=sharing) |
+| <img src="https://github.com/user-attachments/assets/fb969c1b-8631-4306-8536-5ec633cd93d0" width="200" alt="Deloitte Study Materials"> | **Deloitte Complete Study Materials** | [Click Here](https://docs.google.com/document/d/13OYvp4Nc4iEA_qzNL5vyW4quQ1Gjvofn/mobilebasic) |
+| <img src="https://github.com/user-attachments/assets/134c411c-6433-437f-b717-494bbd440a77" width="200" alt="TCS NQT"> | **TCS NQT Preparation 2027 Resources** | [Click Here](https://takeuforward.org/blogs/interview-preparation/tcs-nqt-sheet) |
+| <img src="https://github.com/user-attachments/assets/7663159c-5b86-4d99-9044-af63d44c58eb" width="200" alt="HR Interview"> | **HR Interview Preparation** | [Click Here](https://github.com/Mouneshgouda/instgrame/blob/main/1752442700815.pdf) |
+| <img src="https://github.com/user-attachments/assets/7ff53e11-ad6b-4036-8a3a-e6bff66d6656" width="200" alt="PwC"> | **PwC Recruitment** | [Apply Here](https://app.joinsuperset.com/join/#/signup/student/jobprofiles/b135b47a-696e-46b9-89aa-d1f5377a23b5) |
+| <img src="https://github.com/user-attachments/assets/b14b4cd1-72b9-4e31-8517-546d52f8e26b" width="200" alt="Genpact"> | **Genpact – Analyst, Intelligent Data Management** | [Apply Here](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Analyst--Intelligent-Data-Management-5B_JR10037569?utm_source=sp_auto_dm&utm_referrer=sp_auto_dm&fbclid=PAT01DUAWCDBdleHRuA2FlbQIxMABwZG9mAnNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABp9Wjs33PcUlf8wuPJo-3VXvdQZnTYhEg4pQF96by6x_4BnkS0p1kQwB9FkKM_aem_SMHbuwZOtUcx8zCXWJS0lA) |
+| <img src="https://github.com/user-attachments/assets/d3701c5f-41a7-433c-8c46-cddeb3dc2d91" width="200" alt="Revature"> | **Revature Junior Trainer Opportunity** | [Apply Here](https://www.revature.com/revature-junior-trainer-candidature-confirmation-form?fbclid=PAT01DUAV_QlpleHRuA2FlbQIxMABwZG9mAnNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABp3c9eAKMe0zjw4JcCh4LGO0LoeItbDhuALWngZIedbwI4XnfRqL_fSB0he6P_aem_uTEOmYxvv8Eyk20EJNcCIg) |
+| <img src="https://github.com/user-attachments/assets/980c99d7-17e2-42e9-81e6-261cb0c71a2e" width="200" alt="HCL Tech"> | **HCL Tech Recruitment** | [Apply Here](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=N-edGDrJWk-LaG9MqZQZEs7ZQa-jV8dKqgLxmHVlbZZUMTBJN0pXVzZPNzFGUjBPRFlGMUNSM1JZSi4u&fbclid=PAT01DUAV1EhxleHRuA2FlbQIxMABwZG9mAnNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABpzUiJ0UWKqVuJiI-IAQHB2MklnDSFYgAwiDxOQjW-V4BgOKEaNF0ZrvxH5br_aem_hFJ3KrWfDl3euTeC3fF-Bw) |
+| <img src="https://github.com/user-attachments/assets/bca44456-7ce1-4e0e-b38b-df96132f7d42" width="200" alt="Mass Hiring"> | **6 Biggest Mass Hiring Companies** | [Click Here](https://docs.google.com/document/d/1yNXYQlRCYckxGJp-IJUb5fF3MWKaNbqN9CxkYBg3ybQ/edit?tab=t.0) |
+| <img src="https://github.com/user-attachments/assets/56dffb73-4e6e-450f-ac73-31cb8cce7339" width="200" alt="Infosys Study Materials"> | **Infosys Study Materials** | [Click Here](https://docs.google.com/document/d/1Hfv_EEbo6nX6lh67QQqrOwukBLbqFpGSiX4js0VMsEA/edit?usp=sharing) |
+| <img src="https://github.com/user-attachments/assets/55de050c-2ac8-497f-8c00-5174e95f5fff" width="200" alt="TCS NQT Plan"> | **TCS NQT Preparation Plan** | [Click Here](https://docs.google.com/document/d/1HWJPlE1Q0iceL5aC-Jd3HRMI33HV1oAdDgO8eqhiHlg/mobilebasic?utm_source=sp_auto_dm) |
+| <img src="https://github.com/user-attachments/assets/c78b40cf-daf6-4826-a11f-5d9fef2778b9" width="200" alt="Virtual Internship"> | **Virtual Free Internship Certificate** | [Click Here](https://www.thiranex.in/) |
+| <img src="https://github.com/user-attachments/assets/aef7b7ea-50f2-4003-b3ee-ade361fe40a1" width="200" alt="Cognizant Hiring"> | **Cognizant Biggest Mass Hiring Link** | [Click Here](https://app.joinsuperset.com/join/#/signup/student/jobprofiles/0e4dbdd7-9bef-48b1-a0cd-c574238f40d4) |
+| <img src="https://github.com/user-attachments/assets/332f7093-c45c-4c40-8235-f978c6e82998" width="200" alt="Machine Learning Projects"> | **Product-Based Projects with Source Code** | [Click Here](https://drive.google.com/file/d/1Ee-NO0a1MSFPqsySnHoCczECzPXbsiel/view) |
+| <img src="https://github.com/user-attachments/assets/cbf24cca-a333-4c42-82b3-57f51f84bdcd" width="200" alt="Infosys System Engineer"> | **Infosys System Engineer – 2027 Application** | [Apply Here](https://surveys.infosysapps.com/r/a/SEcampusregistration2027batch) |
